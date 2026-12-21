@@ -12,6 +12,7 @@ from app.models.user import User
 from app.models.driver_profile import DriverProfile
 from app.models.identity_verification import IdentityVerification
 from app.models.driving_licence import DrivingLicence
+from app.models.vehicle import Vehicle
 
 config = context.config
 
