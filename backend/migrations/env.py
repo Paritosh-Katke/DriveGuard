@@ -14,7 +14,8 @@ from app.models.identity_verification import IdentityVerification
 from app.models.driving_licence import DrivingLicence
 from app.models.vehicle import Vehicle
 from app.models.vehicle_authorization import VehicleAuthorization
-
+from app.models.challan import Challan
+from app.models.legal_restriction import LegalRestriction
 
 
 config = context.config
