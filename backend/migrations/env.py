@@ -9,6 +9,8 @@ from alembic import context
 from app.database.base import Base
 from app.database.session import DATABASE_URL
 from app.models.user import User
+from app.models.driver_profile import DriverProfile
+
 
 
 config = context.config
