@@ -11,7 +11,7 @@ from app.database.session import DATABASE_URL
 from app.models.user import User
 from app.models.driver_profile import DriverProfile
 from app.models.identity_verification import IdentityVerification
-
+from app.models.driving_licence import DrivingLicence
 
 config = context.config
 
