@@ -16,7 +16,7 @@ from app.models.vehicle import Vehicle
 from app.models.vehicle_authorization import VehicleAuthorization
 from app.models.challan import Challan
 from app.models.legal_restriction import LegalRestriction
-
+from app.models.verification_log import VerificationLog
 
 config = context.config
 
