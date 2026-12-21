@@ -17,6 +17,10 @@ from app.models.vehicle_authorization import VehicleAuthorization
 from app.models.challan import Challan
 from app.models.legal_restriction import LegalRestriction
 from app.models.verification_log import VerificationLog
+from app.models.access_attempt import AccessAttempt
+from app.models.device_registry import DeviceRegistry
+from app.models.authorization_token import AuthorizationToken
+
 
 config = context.config
 
